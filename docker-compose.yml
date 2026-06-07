@@ -1,0 +1,6 @@
+services:
+  metabase:
+    image: metabase/metabase:latest
+    container_name: metabase_bi_agro
+    network_mode: "host"
+    restart: unless-stopped
